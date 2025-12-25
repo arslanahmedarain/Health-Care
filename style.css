@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f9fb
+}
+
+.hero {
+    background: url("assets/hero.webp");
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.hero-content {
+    background: #017c677e;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    border: none;
+    background: #004d40;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px
+}
+
+nav {
+    background: #ffffff;
+    padding: 15px;
+    text-align: center
+}
+
+nav a {
+    margin: 15px;
+    text-decoration: none;
+    color: #00796b;
+    font-weight: bold
+}
+
+.about {
+    display: flex;
+    padding: 60px;
+    gap: 40px;
+    align-items: center
+}
+
+.about-text {
+    width: 50%
+}
+
+.about-img img {
+    width: 400px;
+    border-radius: 15px
+}
+
+.services {
+    text-align: center;
+    padding: 60px;
+    background: #e0f2f1
+}
+
+.service-box {
+    display: inline-block;
+    width: 280px;
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px
+}
+
+.service-box img {
+    width: 100%;
+    border-radius: 10px
+}
+
+.service-box button {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: #00796b;
+    color: white;
+    border-radius: 5px
+}
+
+.medicine-section {
+    padding: 60px;
+    text-align: center
+}
+
+.medicine-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px
+}
+
+.medicine-card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 12px
+}
+
+.medicine-card img {
+    width: 100%;
+    border-radius: 10px
+}
+
+.checkup-section {
+    padding: 60px;
+    background: #e0f2f1;
+    text-align: center
+}
+
+.checkup-list {
+    display: flex;
+    justify-content: center;
+    gap: 30px
+}
+
+.checkup-card {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 12px
+}
+
+.checkup-card img {
+    width: 100%;
+    border-radius: 10px
+}
+
+footer {
+    background: #004d40;
+    color: white;
+    text-align: center;
+    padding: 20px
+}
